@@ -248,5 +248,7 @@ Staff: pulls, deliveries, and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
